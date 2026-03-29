@@ -2,7 +2,7 @@ For all guides on this wiki, we will use the AMLL TTML tool to create lyrics, yo
 
 https://amll-ttml-tool.stevexmh.net/
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/71b4153b-7db2-477d-8506-44ee6d9101d9" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/71b4153b-7db2-477d-8506-44ee6d9101d9" />
 
 You can begin by adding lyrics from plain text by going to
 
