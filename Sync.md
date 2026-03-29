@@ -38,3 +38,20 @@ This function will automatically segment every line-by-line lyric imported in in
 You can then navigate to the Time tab at the top to enter the timing tab.
 
 <img width="976" height="480" alt="image" src="https://github.com/user-attachments/assets/662f8680-a51a-4aec-bf05-a7ad0b7ef8a1" />
+
+This timing tab may seem complicated and daunting, but your key is using the hotkey cheatsheet at the top of the page:
+
+<img width="143" height="137" alt="image" src="https://github.com/user-attachments/assets/34568a98-baf7-4888-9c2d-3df4bde8b673" />
+
+
+You will use all three keys in word-by-word sync, to account for any pauses in the lyrics. Use the F key to begin timing for a word, and G to go to the next word. On a pause, use the H key to end the word, then use the F key to begin the next word when it starts.
+
+
+https://github.com/user-attachments/assets/2b644543-78d3-4777-b278-07722a8eccf8
+
+
+> [!TIP]
+> Use the player at the bottom to go back if you miss a word or feel you mistimed it, until you get it right. You can also slow down the playback rate for a more accurate sync.
+<img width="323" height="173" alt="image" src="https://github.com/user-attachments/assets/39f40678-8921-463e-80b2-fb9e89c112f3" />
+
+<img width="554" height="71" alt="image" src="https://github.com/user-attachments/assets/85f95554-f9aa-4b18-8078-20d51d328c22" />
