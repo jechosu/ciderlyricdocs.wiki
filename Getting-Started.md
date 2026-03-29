@@ -1,4 +1,4 @@
-# Intro
+# Importing Lyrics and Audio
 
 For all guides on this wiki, we will use the AMLL TTML tool to create lyrics, you can access this tool at the link below:
 
