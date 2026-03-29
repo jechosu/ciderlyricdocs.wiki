@@ -44,7 +44,7 @@ This timing tab may seem complicated and daunting, but your key is using the hot
 <img width="143" height="137" alt="image" src="https://github.com/user-attachments/assets/34568a98-baf7-4888-9c2d-3df4bde8b673" />
 
 
-You will use all three keys in word-by-word sync, to account for any pauses in the lyrics. Use the F key to begin timing for a word, and G to go to the next word. On a pause, use the H key to end the word, then use the F key to begin the next word when it starts. (You can slow down the video below to see when to press each key, press G to reach the next word as if you were actually singing it)
+You will use all three keys in word-by-word sync, to account for any pauses in the lyrics. Use the F key to begin timing for a word, and G to go to the next word. On a pause, use the H key to end the word, then use the F key to begin the next word when it starts. (You can slow down the video below to see when to press each key, press G to reach the next word as if you were actually singing it.)
 
 
 https://github.com/user-attachments/assets/2b644543-78d3-4777-b278-07722a8eccf8
