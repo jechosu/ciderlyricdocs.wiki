@@ -7,8 +7,7 @@ https://amll-ttml-tool.stevexmh.net/
 <img width="854" height="480" alt="image" src="https://github.com/user-attachments/assets/71b4153b-7db2-477d-8506-44ee6d9101d9" />
 
 You can begin by adding lyrics from plain text by going to
-
-### File -> Import Lyrics -> Import from plain text...
+`File -> Import Lyrics -> Import from plain text...`
 
 <img width="539" height="535" alt="image" src="https://github.com/user-attachments/assets/7c4c6448-678b-41e3-9bfd-cc177978f292" />
 
