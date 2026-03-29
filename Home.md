@@ -5,4 +5,4 @@ This is a comprehensive guide on formatting tips and tricks for creating the bes
 Note that this guide is subject to change as Cider continues to develop its lyric renderer.
 
 > [!TIP]
-> The formatting steps can be done using AI to automate some of the optimization, however proofreading is required as AI can and will make mistakes.
+> The formatting steps can be achieved using AI to automate some of the optimization, however proofreading is required as AI can and will make mistakes.
